@@ -74,3 +74,19 @@ img {
    font-size: 13px; line-height: 1.6; color: #8b909a; margin-bottom: 10px; }
 .box31 {
    display: inline-block; border: 1px solid #ffc943; font-family: 'EB Garamond', serif; padding: 12px 32px; margin-top: 18px; }
+   .box32 { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 130px; padding: 100px 5%; background: #f5f8fd; }
+.box33 { width: 100%; max-width: 380px; box-shadow: 30px 30px 0 -6px #f5f8fd, 30px 30px 0 0 #ffc943; }
+.box33 img { position: relative; box-shadow: 0 0 12px #0002; }
+.box34 { flex: 0 1 420px; }
+.box35 { font-family: 'EB Garamond', serif; font-size: 32px; }
+.box36 { width: 34px; height: 2px; background: #ffc943; margin: 14px 0 26px; }
+.box37 { font-size: 14px; line-height: 1.8; color: #8b909a; }
+.box38 { display: flex; margin: 32px 0; }
+.box39 { padding: 0 24px; border-left: 1px solid #ffc943; }
+.box39:first-child { padding-left: 8px; border-left: none; }
+.box40 { font-family: 'EB Garamond', serif; font-size: 36px; }
+.box41 { font-size: 12px; color: #8b909a; margin-top: 8px; }
+.box42 { display: flex; align-items: center; gap: 24px; max-width: 350px; padding: 12px; background: #1b3763; color: #c5cede; font-size: 12px; line-height: 1.9; }
+.box43 { width: 90px; background: #fff; padding: 6px; }
+.box44 { min-width: 0; }
+.box45 { font-family: 'EB Garamond', serif; font-size: 16px; color: #ffc943; }
