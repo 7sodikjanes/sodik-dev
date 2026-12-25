@@ -98,3 +98,11 @@ img {
 .box50 img {  max-width: 200px; height: 60px; object-fit: contain; }
 .box51 { margin: 10px 0; font-family: 'EB Garamond', serif; font-size: 16px; color: #173456; }
 .box52 { font-size: 11px; line-height: 1.5; color: #999; }
+.box53 { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 30px; max-width: 1000px; margin: 0 auto; padding: 50px; background: #1c3763; }
+.box54 { flex: 1 1 300px; max-width: 380px; }
+.box55 { font-family: 'EB Garamond', serif; font-size: 34px; color: #fff; }
+.box56 { max-width: 34px; height: 2px; margin: 18px 0 22px; background: #f2cf5b; }
+.box57 { font-size: 13px; line-height: 1.6; color: #b8c4da; }
+.box58 { max-width: 160px; width: 100%; margin-top: 20px; padding: 13px; font-family: 'EB Garamond', serif; font-size: 14px; color: #fff; background: transparent; border: 1px solid #f2cf5b; cursor: pointer; }
+.box59 { flex: 1 1 300px; max-width: 420px; }
+.box59 img { display: block; width: 100%; max-width: 420px; }
