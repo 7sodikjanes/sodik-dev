@@ -1,4 +1,4 @@
-[25.12.2026 13:42] 0011 | SODIK: * { margin: 0; padding: 0; box-sizing: border-box; }
+* { margin: 0; padding: 0; box-sizing: border-box; }
 body { font-family: Inter, Arial, sans-serif; color: #1b3763; }
 img { display: block; width: 100%; }
 
@@ -55,7 +55,7 @@ img { display: block; width: 100%; }
 .box45 { font-family: 'EB Garamond', serif; font-size: 16px; color: #ffc943; }
 
 .box46 { max-width: 820px; margin: 0 auto; padding: 60px 20px; text-align: center; background: #fff; }
-[25.12.2026 13:42] 0011 | SODIK: .box47 { font-family: 'EB Garamond', serif; font-size: 28px; color: #173456; }
+.box47 { font-family: 'EB Garamond', serif; font-size: 28px; color: #173456; }
 .box48 { max-width: 28px; height: 2px; margin: 12px auto 30px; background: #f2cf5b; }
 .box49 { display: flex; flex-wrap: wrap; justify-content: center; gap: 20px; }
 .box50 { flex: 1 1 170px; max-width: 190px; }
